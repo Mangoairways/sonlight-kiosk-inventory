@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/sonlight-kiosk-inventory/sw.js', { scope: '/sonlight-kiosk-inventory/' })})}
